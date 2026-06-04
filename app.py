@@ -196,7 +196,7 @@ with tab_dashboard:
     with col_m2:
         st.markdown(f'<div class="metric-card" style="border-left: 6px solid #60a5fa;"><div class="metric-title">Döşenen Fiber Kablo</div><div class="metric-value">{toplam_kablo_cekilen:,.0f} m</div><div class="metric-sub" style="color: #60a5fa;">📡 Kalan Kablolama: {(toplam_kazi_yapilan - toplam_kablo_cekilen):,.0f} m</div></div>', unsafe_allow_html=True)
     with col_m3:
-        renk = "#f87171" if uyari_sayisi > 0 else #10b981
+        renk = "#f87171" if uyari_sayisi > 0 else "#10b981"
         st.markdown(f'<div class="metric-card" style="border-left: 6px solid {renk};"><div class="metric-title">Depo Kritik Stok Uyarısı</div><div class="metric-value" style="color: {renk};">{uyari_sayisi} Ürün</div><div class="metric-sub">🚨 Limit Altı Malzeme Kontrolü</div></div>', unsafe_allow_html=True)
     with col_m4:
         try: yoldaki_sevkiyat = len(df_sevkiyat[df_sevkiyat["Durum"] == "Yolda"])
