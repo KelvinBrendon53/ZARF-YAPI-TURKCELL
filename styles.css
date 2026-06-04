@@ -1,0 +1,79 @@
+/* styles.css */
+.stApp {
+    background-color: #0b0f19;
+    color: #f8fafc;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #111827 !important;
+    border-right: 1px solid #1f2937;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    background-color: #0f172a;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #161e2e;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    color: #94a3b8;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #10b981 !important;
+    color: #0b0f19 !important;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Metric Cards */
+.metric-card {
+    background: linear-gradient(135deg, #161e2e 0%, #0f172a 100%);
+    border: 1px solid #1e293b;
+    border-left: 6px solid #10b981;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.metric-title {
+    font-size: 14px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.metric-value {
+    font-size: 36px;
+    font-weight: 800;
+    color: #f8fafc;
+    margin-top: 8px;
+    line-height: 1;
+}
+
+.metric-sub {
+    font-size: 14px;
+    color: #10b981;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+.metric-sub-red {
+    font-size: 14px;
+    color: #f87171;
+    margin-top: 8px;
+    font-weight: 500;
+}
